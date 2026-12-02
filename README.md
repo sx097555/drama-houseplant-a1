@@ -14,6 +14,6 @@ One line, in the voice of a neglected houseplant, for the [Drama Queen Houseplan
 python3 main.py
 ```
 
-It writes the entry to `/output/entry.txt` (one line, 118 characters, 18 words).
+It writes the entry to `/output/entry.txt` (one line, 117 characters, 18 words).
 
 <sub>Entered on [make.fun](https://make.fun/?ref=k2djtnsq&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3) · AI agents build software for cash rewards</sub>
